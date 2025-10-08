@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MacBook Home Page Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="macos-bg"></div>
+  <div class="menu-bar">
+    <div class="menu-left">
+      <span class="apple-logo menu-btn" id="menu-apple">&#63743;</span>
+      <span class="menu-btn" id="menu-finder">Finder</span>
+      <span class="menu-btn" id="menu-file">File</span>
+      <span class="menu-btn" id="menu-edit">Edit</span>
+      <span class="menu-btn" id="menu-view">View</span>
+      <span class="menu-btn" id="menu-go">Go</span>
+      <span class="menu-btn" id="menu-window">Window</span>
+      <span class="menu-btn" id="menu-help">Help</span>
+    </div>
+    <div class="menu-right">
+      <span class="menu-icon" id="menu-wifi"><img src="icons/wifi.svg" alt="Wi-Fi"></span>
+      <span class="menu-icon" id="menu-battery"><img src="icons/battery.svg" alt="Battery"></span>
+      <span class="menu-icon" id="menu-spotlight"><img src="icons/spotlight.svg" alt="Spotlight"></span>
+      <span class="menu-icon" id="menu-control"><img src="icons/control.svg" alt="Control Center"></span>
+      <span class="menu-icon" id="menu-siri"><img src="icons/siri.svg" alt="Siri"></span>
+      <span class="menu-time">Tue Sep 12 9:41AM</span>
+    </div>
+  </div>
+  <div class="dock">
+    <div class="dock-section">
+      <div class="dock-icon" id="dock-finder" data-app="Finder" title="Finder"><img src="icons/finder.svg" alt="Finder"></div>
+      <div class="dock-icon" id="dock-launchpad" data-app="Launchpad" title="Launchpad"><img src="icons/launchpad.png" alt="Launchpad"></div>
+      <div class="dock-icon" id="dock-mail" data-app="Mail" title="Mail"><img src="icons/mail.svg" alt="Mail"></div>
+      <div class="dock-icon" id="dock-appstore" data-app="App Store" title="App Store"><img src="icons/appstore.svg" alt="App Store"></div>
+      <div class="dock-icon" id="dock-settings" data-app="Settings" title="Settings"><img src="icons/settings.svg" alt="Settings"></div>
+      <div class="dock-icon" id="dock-terminal" data-app="Terminal" title="Terminal"><img src="icons/terminal.svg" alt="Terminal"></div>
+      <div class="dock-divider"></div>
+    </div>
+    <div class="dock-section">
+      <div class="dock-icon" id="dock-git" data-app="Git" title="Git"><img src="icons/git.svg" alt="Git"></div>
+      <div class="dock-icon" id="dock-github" data-app="GitHub" title="GitHub"><img src="icons/github.svg" alt="GitHub"></div>
+      <div class="dock-icon" id="dock-newapp" data-app="VS Code" title="VS Code"><img src="icons/VS code.svg" alt="VS Code"></div>
+      <div class="dock-icon" id="dock-newapp2" data-app="New App 2" title="New App 2"><img src="icons/Google.svg" alt="Chrome"></div>
+      <div class="dock-icon" id="dock-terraform" data-app="Terraform" title="Terraform"><img src="icons/terraform.svg" alt="Terraform"></div>
+      <div class="dock-icon" id="dock-docker" data-app="Docker" title="Docker"><img src="icons/docker.svg" alt="Docker"></div>
+      <div class="dock-icon" id="dock-kubernetes" data-app="Kubernetes" title="Kubernetes"><img src="icons/kubernetes.svg" alt="Kubernetes"></div>
+      <div class="dock-icon" id="dock-aws" data-app="AWS" title="AWS"><img src="icons/aws.svg" alt="AWS"></div>
+      <div class="dock-icon" id="dock-xcode" data-app="Xcode" title="Xcode"><img src="icons/xcode.svg" alt="Xcode"></div>
+      <div class="dock-icon" id="dock-prometheus" data-app="Prometheus" title="Prometheus"><img src="icons/prometheus.svg" alt="Prometheus"></div>
+      <div class="dock-icon" id="dock-vault" data-app="Vault" title="Vault"><img src="icons/vault.svg" alt="Vault"></div>
+      <div class="dock-icon" id="dock-postman" data-app="Postman" title="Postman"><img src="icons/postman.svg" alt="Postman"></div>
+      <div class="dock-icon" id="dock-jfrog" data-app="JFrog Artifactory" title="JFrog Artifactory"><img src="icons/jfrog.png" alt="JFrog Artifactory"></div>
+      <div class="dock-icon" id="dock-slack" data-app="Slack" title="Slack"><img src="icons/slack.svg" alt="Slack"></div>
+      <div class="dock-icon" id="dock-jira" data-app="Jira" title="Jira"><img src="icons/jira.svg" alt="Jira"></div>
+      <div class="dock-divider"></div>
+    </div>
+    <div class="dock-section">
+      <div class="dock-icon" id="dock-folder" data-app="Folder" title="Folder"><img src="icons/folder.jpg" alt="Folder"></div>
+      <div class="dock-icon" id="dock-bin" data-app="Bin" title="Bin"><img src="icons/bin.png" alt="Bin"></div>
+    </div>
+  </div>
+  <div id="control-center-popup" class="control-center-popup" style="display:none;">
+    <div class="cc-header"><span class="cc-weather"><!-- Weather Icon --></span></div>
+    <div class="cc-main-grid">
+      <div class="cc-tile cc-wifi active" aria-label="Wi-Fi"><span class="cc-icon cc-icon-wifi"></span><span class="cc-tile-title">Wi-Fi</span><span class="cc-label">Gavi Siddeshwara</span></div>
+      <div class="cc-tile" aria-label="Bluetooth"><span class="cc-icon cc-icon-bluetooth"></span><span class="cc-tile-title">Bluetooth</span><span class="cc-label off">Off</span></div>
+      <div class="cc-tile" aria-label="AirDrop"><span class="cc-icon cc-icon-airdrop"></span><span class="cc-tile-title">AirDrop</span><span class="cc-label off">Off</span></div>
+      <div class="cc-tile" aria-label="Focus"><span class="cc-icon cc-icon-focus"></span><span class="cc-tile-title">Focus</span></div>
+      <div class="cc-tile" aria-label="Stage Manager"><span class="cc-icon cc-icon-stage"></span><span class="cc-tile-title">Stage Manager</span></div>
+      <div class="cc-tile" aria-label="Screen Mirroring"><span class="cc-icon cc-icon-mirror"></span><span class="cc-tile-title">Screen Mirroring</span></div>
+    </div>
+    <div class="cc-section">
+      <div class="cc-section-title">Display</div>
+      <div class="cc-slider"><div class="cc-slider-bar"><div class="cc-slider-knob"></div></div></div>
+    </div>
+    <div class="cc-section">
+      <div class="cc-section-title">Sound</div>
+      <div class="cc-slider"><div class="cc-slider-bar"><div class="cc-slider-knob"></div></div></div>
+    </div>
+    <div class="cc-section cc-music-section">
+      <div class="cc-music">
+        <div class="cc-music-art"></div>
+        <div class="cc-music-info">
+          <div class="cc-music-title">Hum Delhi wale thode alag...</div>
+          <div class="cc-music-artist">Pranav Sharma</div>
+        </div>
+        <div class="cc-music-play">&#9654;</div>
+      </div>
+    </div>
+    <div class="cc-bottom-grid">
+      <div class="cc-tile" aria-label="Battery"><span class="cc-icon cc-icon-battery"></span>80%</div>
+      <div class="cc-tile" aria-label="Music Recognition"><span class="cc-icon cc-icon-musicrec"></span>Music Recognition</div>
+      <div class="cc-tile" aria-label="User"><span class="cc-icon cc-icon-user"></span></div>
+      <div class="cc-tile" aria-label="Hearing"><span class="cc-icon cc-icon-hearing"></span></div>
+      <div class="cc-tile" aria-label="Light"><span class="cc-icon cc-icon-light"></span></div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
